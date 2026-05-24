@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barra de navegación</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <nav class="contenedor-nav">
+        <div class="logo">
+            <img src="logo.png" alt="Logo">
+            <span>Hotel</span>
+        </div>
+
+        <div class="menu">
+            <a href="#">Destinos</a>
+            <a href="#">Ofertas</a>
+            <a href="#">Experiencias</a>
+            <a href="#">Blog</a>
+            <a href="#">Nosotros</a>
+            <a href="#">Contacto</a>
+            <a href="reservar.html"><button>Reservar</button></a>
+        </div>
+    </nav>
+    <div class="fondo"style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/8/84/Exploring_Cusco%E2%80%A6Plaza_de_armas%2C_Centro_Historico_%288443408703%29.jpg')">
+        <div class="fondo-1">
+            <h2>Vamos por Nuevas Aventuras </h2>
+            <a href="#">Reservar</a>
+        </div>
+    </div>
+
+    <div class="buscador">
+        <div class="campo">
+            <label>LLEGADA</label>
+            <input type="date">
+        </div>
+
+        <div class="campo">
+            <label>SALIDA</label>
+            <input type="date">
+        </div>
+
+        <div class="campo-boton">
+            <button>Buscar Habitaciones</button>
+        </div>
+    </div>
+
+    <div class="imagenes">
+        <div class="tarjeta"style="background-image: url('https://www.elfuertemarbella.com/wp-content/uploads/2023/07/el-fuerte-marbella-habitacion-jacaranda-frontal-mar-01-1.jpg?_gl=1*u24n04*_up*MQ..*_ga*MTQyOTE1ODI3NS4xNzc3NTE3ODg4*_ga_KYWCC6HEVV*czE3Nzc1MTc4ODUkbzEkZzAkdDE3Nzc1MTc4ODUkajYwJGwwJGgw*_ga_66VJDGEWNP*czE3Nzc1MTc4ODUkbzEkZzAkdDE3Nzc1MTc4ODUkajYwJGwwJGgxNDY0ODgzNDgy')">
+            <div class="contenido">
+                <h2>HOTEL</h2>
+            </div>
+        </div>
+        <div class="tarjeta"style="background-image: url('https://static-resources-elementor.mirai.com/wp-content/uploads/sites/346/Image-3.jpg')">
+            <div class="contenido">
+                <h2>HOTEL</h2>
+            </div>
+        </div>
+    </div>
+    <!-- Galeria interactiva -->
+    <div class="imagenes1">
+        <div class="tarjeta1">
+            <p>Los mejores miradores para visitar en Cusco</p>
+            <div class="galeria-interactiva">
+                <img id="imagen-1" 
+                src="https://cuscoperu.b-cdn.net/wp-content/uploads/2025/03/Mirador-de-San-Cristobal-768x432.webp"
+                alt="imagen1"
+                onmouseover="cambiarImagen()" 
+                onmouseout="volverimagen()">
+            </div>
+        </div>
+    </div>
+    <!-- Boton whatsapp -->
+     <!-- BOTON FLOTANTE WHATSAPP -->
+
+<a href="https://wa.me/+51900650835" 
+   class="whatsapp" 
+   target="_blank">
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+    alt="WhatsApp">
+
+</a>
+    <script src="interaction.js"></script>
+</body>
+</html>

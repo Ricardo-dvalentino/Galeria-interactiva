@@ -1,0 +1,189 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body{
+    background-color: #111;
+}
+
+/* NAVBAR */
+
+.contenedor-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    height: 70px;
+    padding: 0 30px;
+
+    background-color: #111;
+    border-bottom: 1px solid #C9A24A;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #C9A24A;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.logo img{
+    width: 40px;
+    border-radius: 10px;
+}
+
+.menu{
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #C9A24A;
+    font-size: 18px;
+}
+
+.menu button{
+    background-color: #C9A24A;
+    color: white;
+
+    border: none;
+    padding: 8px 18px;
+
+    border-radius: 20px;
+    cursor: pointer;
+
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu button:hover{
+    background-color: #a88432;
+    transform: scale(1.05);
+}
+
+/* FONDO */
+
+.fondo-reserva{
+    min-height: 100vh;
+
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/8/84/Exploring_Cusco%E2%80%A6Plaza_de_armas%2C_Centro_Historico_%288443408703%29.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px;
+}
+
+/* FORMULARIO */
+
+.formulario{
+    width: 700px;
+
+    background: rgba(17,17,17,0.92);
+
+    border: 1px solid #C9A24A;
+    border-radius: 25px;
+
+    padding: 40px;
+
+    backdrop-filter: blur(5px);
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.formulario h2{
+    text-align: center;
+
+    color: #C9A24A;
+    font-size: 40px;
+
+    margin-bottom: 30px;
+}
+
+.grupo{
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 20px;
+}
+
+.grupo label{
+    color: #C9A24A;
+    margin-bottom: 8px;
+    font-size: 17px;
+}
+
+.grupo input,
+.grupo select,
+.grupo textarea{
+    padding: 14px;
+
+    border-radius: 12px;
+    border: 1px solid #C9A24A;
+
+    background-color: #222;
+    color: white;
+
+    outline: none;
+    font-size: 16px;
+}
+
+.grupo textarea{
+    resize: none;
+    height: 120px;
+}
+
+.grupo input:focus,
+.grupo select:focus,
+.grupo textarea:focus{
+    border-color: #fff;
+}
+
+/* FILAS */
+
+.fila{
+    display: flex;
+    gap: 20px;
+}
+
+.fila .grupo{
+    width: 100%;
+}
+
+/* BOTON */
+
+.btn-reservar{
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+    border-radius: 15px;
+
+    background-color: #C9A24A;
+    color: white;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-reservar:hover{
+    background-color: #a88432;
+    transform: scale(1.02);
+}

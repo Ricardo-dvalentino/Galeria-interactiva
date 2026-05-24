@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservar Hotel</title>
+    <link rel="stylesheet" href="reservar.css">
+</head>
+<body>
+
+    <nav class="contenedor-nav">
+
+        <div class="logo">
+            <img src="logo.png" alt="Logo">
+            <span>Hotel</span>
+        </div>
+
+        <div class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="#">Destinos</a>
+            <a href="#">Ofertas</a>
+            <a href="#">Experiencias</a>
+            <a href="#">Contacto</a>
+            </a>
+        </div>
+
+    </nav>
+
+    <section class="fondo-reserva">
+
+        <form class="formulario">
+
+            <h2>Reserva Tu Habitación</h2>
+
+            <div class="grupo">
+                <label>Nombres</label>
+                <input type="text" placeholder="Ingrese sus nombres">
+            </div>
+
+            <div class="grupo">
+                <label>Apellidos</label>
+                <input type="text" placeholder="Ingrese sus apellidos">
+            </div>
+
+            <div class="grupo">
+                <label>Correo Electrónico</label>
+                <input type="email" placeholder="Ingrese su correo">
+            </div>
+
+            <div class="grupo">
+                <label>Teléfono</label>
+                <input type="tel" placeholder="Ingrese su teléfono">
+            </div>
+
+            <div class="fila">
+
+                <div class="grupo">
+                    <label>Fecha de Llegada</label>
+                    <input type="date">
+                </div>
+
+                <div class="grupo">
+                    <label>Fecha de Salida</label>
+                    <input type="date">
+                </div>
+
+            </div>
+
+            <div class="fila">
+
+                <div class="grupo">
+                    <label>Habitaciones</label>
+                    <select>
+                        <option>1 Habitación</option>
+                        <option>2 Habitaciones</option>
+                        <option>3 Habitaciones</option>
+                    </select>
+                </div>
+
+                <div class="grupo">
+                    <label>Tipo de Habitación</label>
+                    <select>
+                        <option>Simple</option>
+                        <option>Doble</option>
+                        <option>Suite</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="grupo">
+                <label>Mensaje</label>
+                <textarea placeholder="Escriba algún detalle adicional"></textarea>
+            </div>
+
+            <button type="submit" class="btn-reservar">
+                Confirmar Reserva
+            </button>
+
+        </form>
+
+    </section>
+    <script src="reservar.js"></script>
+</body>
+</html>
